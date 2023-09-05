@@ -27,9 +27,9 @@ Each participant plays the CISO role (player turn). Each player turn has a minim
 At the end of each turn, you are evaluated. Your CISO Next player starts his/her turn. End state of game: Each player has played a CISO turn and been debriefed. This is in short an open form game without winners or scores. 
 
 ### Your turn now! (detailed proceedings)
-At the start of your turn, you are handed a CISO rolecard – a profile as you are perceived - and organization card. Hit me! 
+At the start of your turn, you are handed a CISO rolecard – a profile as you are perceived - and organization card. Hit me (twice)! 
 
-**Round 1:** After reading aloud your rolecard and organization, you get exposed to a situation booster card for three turns (3 x hit me). The CISO player chooses one action to react, mitigate, avoid or boost this situation within following domains: 
+**Round 1:** After reading aloud your rolecard and organization, you get exposed to a situation booster card for three turns. The CISO player chooses one action to react, mitigate, avoid or boost this situation within following domains: 
 * Workforce – board, communications, career, culture
 * Governance – framework, metrics, budget, risk management
 * Controls -  technical, administrative, procedural measures
