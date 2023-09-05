@@ -36,7 +36,8 @@ At the start of your turn, you are handed a CISO rolecard – a profile as you a
 The other players play along with an alternative role card (f.eks. CTO, CFO, CIO, or combined). Assumptions will be part of the game, so play along.
  
 At the end of round comes a common debriefing.
-Together with the other players, you assess where you place yourself on the tribal map. The other players share what kind of CISO they experience you were.![image](https://github.com/koenmatthys/CISO-blackjack/assets/18529975/8781b8dd-c9e1-4200-8515-362f799b1678)
+Together with the other players, you assess where you place yourself on the tribal map. The other players share what kind of CISO they experience you were.
+![image](https://github.com/koenmatthys/CISO-blackjack/assets/18529975/8781b8dd-c9e1-4200-8515-362f799b1678)
 
 Feedback round: How did I do, why the tribal card?
 
