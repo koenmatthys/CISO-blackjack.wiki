@@ -1,6 +1,6 @@
-## CISO-blackjack wiki!
+## CISO-blackjack Wiki!
 
-### Why
+### Why CISO Blackjack?
 CISO need to understand and experiment with their roles
 CISO can be categorized in categories, but most of all, they are combined successful or partly failed versions of the archetypes (1-Enabler, 2- Technologist, 3-Compliance officer and 4-Cost Center approach.
 This roleplay offers a playground to improve your CISO role
@@ -20,6 +20,10 @@ Final objective of the game: Share experiences and advices of the daily CISO con
 * Organizational card (context card)
 * Alternative role card (for the peer players)
 * Situational booster cards (some of these can be blank)
+3. A mini board (or 4 postit) arranged as a forcefield
 
+### How is it played?
+Each participant plays the CISO role (player turn). Each player turn has a minimum of three rounds (player round)
+At the end of each turn, you are evaluated. Your CISO Next player starts his/her turn. End state of game: Each player has played a CISO turn and been debriefed. This is in short an open form game without winners or scores. 
 
 
