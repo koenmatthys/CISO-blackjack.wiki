@@ -16,11 +16,11 @@ Final objective of the game: Share experiences and advices of the daily CISO con
 ### What do you need?
 1. A room, a table and three-six chairs
 2. Four type of cards: 
-* CISO archetype card
-* Organizational card (context card)
-* Alternative role card (for the peer players)
-* Situational booster cards (some of these can be blank)
-3. A mini board (or 4 postit) arranged as a forcefield
+* CISO archetype card (5-10, examples in bottom of Wiki)
+* Organizational card (context card) (5-10, examples in bottom of Wiki)
+* Alternative role card (for the peer players) (3-5,examples in bottom of Wiki)
+* Situational booster cards (10-20, some of these can be blank, examples in bottom of Wiki)
+3. A mini board (or 4 post-its) arranged as a forcefield, a tribal map
 
 ### How is it played?
 Each participant plays the CISO role (player turn). Each player turn has a minimum of three rounds (player round)
@@ -39,7 +39,19 @@ At the end of round comes a common debriefing.
 Together with the other players, you assess where you place yourself on the tribal map. The other players share what kind of CISO they experience you were.
 ![image](https://github.com/koenmatthys/CISO-blackjack/assets/18529975/8781b8dd-c9e1-4200-8515-362f799b1678)
 
-Feedback round: How did I do, why the tribal card?
+### Examples of cards
+CISO Role cards
+1. King/Queen without a castle
+![image](https://github.com/koenmatthys/CISO-blackjack/assets/18529975/e1aecd44-5330-49a6-9d64-fdbbe9cb2134)
+2. An Englishman in New York CISO
+![image](https://github.com/koenmatthys/CISO-blackjack/assets/18529975/860fcbed-9975-4ed6-853e-b8efe8af96f2)
+3. The token CISO
+![image](https://github.com/koenmatthys/CISO-blackjack/assets/18529975/de135918-8615-40a5-b318-3219a8791f67)
+
+Organisational context cards
+
+Alternative role cards
+
 
 
 
