@@ -43,14 +43,23 @@ Together with the other players, you assess where you place yourself on the trib
 CISO Role cards
 1. King/Queen without a castle
 ![image](https://github.com/koenmatthys/CISO-blackjack/assets/18529975/e1aecd44-5330-49a6-9d64-fdbbe9cb2134)
+
 2. An Englishman in New York CISO
 ![image](https://github.com/koenmatthys/CISO-blackjack/assets/18529975/860fcbed-9975-4ed6-853e-b8efe8af96f2)
+
 3. The token CISO
 ![image](https://github.com/koenmatthys/CISO-blackjack/assets/18529975/de135918-8615-40a5-b318-3219a8791f67)
 
 Organisational context cards
+![image](https://github.com/koenmatthys/CISO-blackjack/assets/18529975/6f9069f8-ed82-4266-8725-bd9fef5ae63e)
 
 Alternative role cards
+![image](https://github.com/koenmatthys/CISO-blackjack/assets/18529975/c2bd2339-6c72-4d58-80ca-3234de03e2ba)
+
+
+Situation booster cards
+![image](https://github.com/koenmatthys/CISO-blackjack/assets/18529975/77c9d17f-edc6-4bd8-925a-f305f97bcd50)
+
 
 
 
