@@ -19,7 +19,7 @@ Final objective of the game: Share experiences and advices of the daily CISO con
 * CISO archetype card (5-10, examples in bottom of Wiki)
 * Organizational card (context card) (5-10, examples in bottom of Wiki)
 * Alternative role card (for the peer players) (3-5,examples in bottom of Wiki)
-* Situational booster cards (10-20, some of these can be blank, examples in bottom of Wiki)
+* Situational booster cards (10-20, examples in bottom of Wiki). Preferably, the participant fill out some of the blank booster cards with own experiences, and add them to the deck
 3. A small piece (representing a player) and a mini board (or 4 post-its) arranged as a forcefield, a tribal map. 
 
 ### How is it played?
