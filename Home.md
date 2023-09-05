@@ -20,7 +20,7 @@ Final objective of the game: Share experiences and advices of the daily CISO con
 * Organizational card (context card) (5-10, examples in bottom of Wiki)
 * Alternative role card (for the peer players) (3-5,examples in bottom of Wiki)
 * Situational booster cards (10-20, some of these can be blank, examples in bottom of Wiki)
-3. A mini board (or 4 post-its) arranged as a forcefield, a tribal map
+3. A small piece (representing a player) and a mini board (or 4 post-its) arranged as a forcefield, a tribal map. 
 
 ### How is it played?
 Each participant plays the CISO role (player turn). Each player turn has a minimum of three rounds (player round)
@@ -38,6 +38,10 @@ The other players play along with an alternative role card (f.eks. CTO, CFO, CIO
 At the end of round comes a common debriefing.
 Together with the other players, you assess where you place yourself on the tribal map. The other players share what kind of CISO they experience you were.
 ![image](https://github.com/koenmatthys/CISO-blackjack/assets/18529975/8781b8dd-c9e1-4200-8515-362f799b1678)
+
+
+### Summary: Structure of the game (according to Klabbers' taxonomy)
+![image](https://github.com/koenmatthys/CISO-blackjack/assets/18529975/cfd701e8-94ff-43eb-8a0d-49418e1c6176)
 
 ### Examples of cards
 CISO Role cards
