@@ -1,9 +1,9 @@
 ## CISO-blackjack Wiki!
 
 ### Why CISO Blackjack?
-CISO need to understand and experiment with their roles
-CISO can be categorized in categories, but most of all, they are combined successful or partly failed versions of the archetypes (1-Enabler, 2- Technologist, 3-Compliance officer and 4-Cost Center approach.
-This roleplay offers a playground to improve your CISO role
+* CISO need to understand and experiment with their roles
+* CISO can be categorized in categories, but most of all, they are combined successful or partly failed versions of the archetypes (1-Enabler, 2- Technologist, 3-Compliance officer and 4-Cost Center approach.
+* This roleplay offers a playground to improve your CISO role
 
 ### Why use the structure of a game?
 Games and simulations offer the perfect training environment.
