@@ -7,11 +7,12 @@
 
 ### Why use the structure of a game?
 Games and simulations offer the perfect training environment.
-* Try out new approaces
+* Try out new approaches
 * Fail often
 * Mirroring function
 * Arena for safe feedback
-Final objective of the game: Share experiences and advices of the daily CISO context
+
+* Final objective of the game: Share experiences and advices of the daily CISO context
 
 ### What do you need?
 1. A room, a table and three-six chairs
