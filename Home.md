@@ -7,12 +7,12 @@
 
 ### Why use the structure of a game?
 Games and simulations offer the perfect training environment.
+Final objective of the game: Share experiences and advices of the daily CISO context
+
 * Try out new approaches
 * Fail often
 * Mirroring function
 * Arena for safe feedback
-
-* Final objective of the game: Share experiences and advices of the daily CISO context
 
 ### What do you need?
 1. A room, a table and three-six chairs
@@ -34,7 +34,7 @@ At the start of your turn, you are handed a CISO rolecard – a profile as you a
 * Workforce – board, communications, career, culture
 * Governance – framework, metrics, budget, risk management
 * Controls -  technical, administrative, procedural measures
-The other players play along with an alternative role card (f.eks. CTO, CFO, CIO, or combined) and challenge the CISO. Assumptions will be part of the game, so play along.
+The other players play along with an alternative role card (f.eks. CTO, CFO, CIO, or combined) and challenge the player with the particular CISO card. Assumptions will be part of the game, so play along.
  
 At the end of round comes a common debriefing: How did you play your hand?
 Together with the other players, you assess how you did and where you place yourself on the tribal map. The other players share as what kind of CISO they experience you.
@@ -63,5 +63,7 @@ Alternative role cards
 Situation booster cards
 ![image](https://github.com/koenmatthys/CISO-blackjack/assets/18529975/77c9d17f-edc6-4bd8-925a-f305f97bcd50)
 
-
+Resources used in developement of Game:
+Gartner: First hundred days of CISO
+McGraw et al.: [Four tribes](chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://www.garymcgraw.com/wp-content/uploads/2018/01/CISO-2017.pdf)
 
