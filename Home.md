@@ -45,12 +45,15 @@ Together with the other players, you assess how you did and where you place your
 ### Examples of cards
 CISO Role cards
 1. King/Queen without a castle
+
 ![image](https://github.com/koenmatthys/CISO-blackjack/assets/18529975/e1aecd44-5330-49a6-9d64-fdbbe9cb2134)
 
 2. An Englishman in New York CISO
+
 ![image](https://github.com/koenmatthys/CISO-blackjack/assets/18529975/860fcbed-9975-4ed6-853e-b8efe8af96f2)
 
 3. The token CISO
+
 ![image](https://github.com/koenmatthys/CISO-blackjack/assets/18529975/de135918-8615-40a5-b318-3219a8791f67)
 
 Organisational context cards
